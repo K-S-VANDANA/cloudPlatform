@@ -1,0 +1,6 @@
+cat <<EOT > .gitignore
+.DS_Store
+*.log
+*.pdf
+resume/
+EOT
